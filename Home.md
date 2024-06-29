@@ -1,9 +1,9 @@
 # Introduction of the group-9
 ## Group Mentor: Kunjan Shinde
-### Need Statement:Thinkering lab is need of an automatic drill bit dispensing machine
+### Need Statement: Thinkering lab is need of an automatic drill bit dispensing machine
 |SI.NO|NAME|BRANCH|HOBBIES|ADDRESS|PHOTO|
 |-----|----|------|-------|-------|-----|
-|1|**Gulshan Kumar**|Computer Science & Engineering |Traveling |Chatra|![photo_2021-04-13_18-21-34](https://user-images.githubusercontent.com/105659903/168949234-95bb5955-6d14-4e9d-a484-1b7fa416ab29.jpg)|
+|1|**Gulshan Kumar**|Computer Science & Engineering |Traveling, Keepsaking, Numismatics|Chatra|![photo_2021-04-13_18-21-34](https://user-images.githubusercontent.com/105659903/168949234-95bb5955-6d14-4e9d-a484-1b7fa416ab29.jpg)|
 |2|**SHRADDHA PATIL**|COMPUTER SCIENCE|DRAWING,SINGING|VIJAYAPUR|![image](https://user-images.githubusercontent.com/105493036/168621490-1b9a321d-3472-4d50-9cb6-7e8fdb033a51.png)
 |3|**SHUBHAM GHADAGE**|ELECTRONICS AND COMMUNICATION|MUSIC,SWIMMING,GAMING|DEVIKHINDI|![WhatsApp Image 2022-05-18 at 8 49 09 AM (1)](https://user-images.githubusercontent.com/105492919/168950554-cfe39c29-da97-44ff-8240-b2de40670bbd.jpeg)
 |4|**RECHAL GADVI**|ELECTRONICS AND COMMUNICATION|READING NOVELS,INSTRUMENTAL PLAYING|BELGAVI|![image](https://user-images.githubusercontent.com/105495195/168646121-9a4fcaa9-0374-4420-a3de-3435de832f43.png)
